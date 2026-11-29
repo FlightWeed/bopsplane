@@ -1,14 +1,88 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=https://bopsvids.com/">
-<link rel="canonical" href="https://bopsvids.com/">
-<title>Redirecting</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09080e">
+  <title>Ready to Have Fun?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; min-height: 100%; margin: 0; }
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      min-height: 100dvh;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse 42% 39% at 50% 49%, rgba(100, 39, 111, .38) 0%, rgba(52, 24, 61, .25) 43%, rgba(9, 8, 14, 0) 100%),
+        #09080e;
+      color: #fff;
+      font-family: Inter, Arial, Helvetica, sans-serif;
+    }
+    main {
+      width: min(100%, 440px);
+      text-align: center;
+      transform: translateY(2px);
+    }
+    .sparkle {
+      color: #f58bd7;
+      font-size: 34px;
+      line-height: 1;
+      margin-bottom: 76px;
+      font-weight: 400;
+    }
+    h1 {
+      margin: 0 0 58px;
+      font-size: clamp(48px, 10.5vw, 78px);
+      line-height: 1.05;
+      letter-spacing: -0.075em;
+      font-weight: 900;
+    }
+    h1 span { display: block; }
+    h1 .pink { color: #f28bd4; }
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      width: min(100%, 410px);
+      min-height: 106px;
+      margin: 0 auto;
+      padding: 20px 30px;
+      border-radius: 999px;
+      background: #fff;
+      color: #17121d;
+      text-decoration: none;
+      font-size: clamp(21px, 5vw, 29px);
+      font-weight: 900;
+      letter-spacing: -0.045em;
+      box-shadow: 0 0 48px rgba(231, 112, 216, .14);
+      -webkit-tap-highlight-color: transparent;
+      transition: transform .15s ease;
+    }
+    .button:active { transform: scale(.97); }
+    .arrow { font-size: 1.35em; line-height: .8; font-weight: 800; }
+    @media (max-height: 700px) {
+      .sparkle { margin-bottom: 42px; }
+      h1 { margin-bottom: 38px; }
+      .button { min-height: 82px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+  </style>
 </head>
 <body>
-<p><a href="https://bopsvids.com/">Continue to BopsVids</a></p>
-<script>location.replace('https://bopsvids.com/');</script>
+  <main>
+    <div class="sparkle" aria-hidden="true">✦</div>
+    <h1><span>Ready to</span><span class="pink">Have Fun?</span></h1>
+    <a class="button" href="https://bopsvids.com/" aria-label="Open in Browser">
+      <span>Open in Browser</span><span class="arrow" aria-hidden="true">↗</span>
+    </a>
+  </main>
 </body>
 </html>
