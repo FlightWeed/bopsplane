@@ -3,14 +3,107 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=https://bopsvids.com/">
-  <link rel="canonical" href="https://bopsvids.com/">
-  <title>Redirecting...</title>
-  <script>
-    window.location.replace("https://bopsvids.com/");
-  </script>
+  <meta name="theme-color" content="#080808">
+  <title>BopsPlane | Continue Now</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; margin: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      padding: 24px;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #080808;
+      isolation: isolate;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -60%;
+      z-index: -2;
+      background: linear-gradient(125deg,
+        #050505 0%, #242424 18%, #f5f5f5 36%,
+        #777 50%, #fff 64%, #292929 82%, #050505 100%);
+      background-size: 300% 300%;
+      animation: gradientFlow 14s ease-in-out infinite alternate;
+      filter: blur(38px);
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(ellipse at center, rgba(0,0,0,.12), rgba(0,0,0,.7));
+    }
+    @keyframes gradientFlow {
+      0% { transform: translate(-9%, -8%) rotate(0deg); background-position: 0% 50%; }
+      50% { transform: translate(7%, 5%) rotate(8deg); background-position: 100% 50%; }
+      100% { transform: translate(-3%, 9%) rotate(-7deg); background-position: 30% 100%; }
+    }
+    main { width: min(100%, 560px); text-align: center; }
+    .mark {
+      display: inline-grid;
+      place-items: center;
+      width: 94px;
+      height: 94px;
+      margin-bottom: 26px;
+      border: 1px solid rgba(255,255,255,.65);
+      border-radius: 26px;
+      background: rgba(0,0,0,.55);
+      box-shadow: 0 12px 50px rgba(0,0,0,.35), inset 0 1px rgba(255,255,255,.15);
+      font-size: 48px;
+    }
+    h1 {
+      margin: 0 0 34px;
+      font-size: clamp(38px, 8vw, 64px);
+      line-height: 1;
+      font-weight: 900;
+      letter-spacing: -2.5px;
+      text-shadow: 0 4px 24px rgba(0,0,0,.45);
+    }
+    .continue {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      width: min(100%, 390px);
+      min-height: 76px;
+      margin: 0 auto;
+      padding: 18px 30px;
+      border: 2px solid rgba(255,255,255,.9);
+      border-radius: 18px;
+      color: #080808;
+      background: linear-gradient(110deg, #fff, #d8d8d8, #fff);
+      box-shadow: 0 14px 42px rgba(0,0,0,.42), 0 0 28px rgba(255,255,255,.16);
+      font-size: clamp(21px, 5vw, 27px);
+      font-weight: 900;
+      letter-spacing: .3px;
+      text-decoration: none;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .continue:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 20px 52px rgba(0,0,0,.5), 0 0 38px rgba(255,255,255,.3);
+    }
+    .continue:focus-visible { outline: 3px solid #fff; outline-offset: 6px; }
+    .continue span { font-size: 29px; }
+    @media (prefers-reduced-motion: reduce) {
+      body::before { animation: none; }
+      .continue { transition: none; }
+    }
+  </style>
 </head>
 <body>
-  <p>Redirecting to <a href="https://bopsvids.com/">BopsVids.com</a>...</p>
+  <main>
+    <div class="mark" aria-label="18 plus">🔞</div>
+    <h1>Ready?</h1>
+    <a class="continue" href="https://bopsvids.com/">
+      <span aria-hidden="true">🔞</span>
+      Continue Now
+    </a>
+  </main>
 </body>
 </html>
