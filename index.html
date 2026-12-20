@@ -24,9 +24,7 @@
       position: fixed;
       inset: -60%;
       z-index: -2;
-      background: linear-gradient(125deg,
-        #050505 0%, #111 18%, #292929 34%,
-        #555 48%, #aaa 60%, #333 76%, #050505 100%);
+      background: linear-gradient(125deg, #000 0%, #050505 22%, #101010 38%, #242424 52%, #444 62%, #171717 78%, #000 100%);
       background-size: 300% 300%;
       animation: gradientFlow 14s ease-in-out infinite alternate;
       filter: blur(38px);
@@ -36,7 +34,7 @@
       position: fixed;
       inset: 0;
       z-index: -1;
-      background: radial-gradient(ellipse at center, rgba(0,0,0,.38), rgba(0,0,0,.84));
+      background: radial-gradient(ellipse at center, rgba(0,0,0,.62), rgba(0,0,0,.94));
     }
     @keyframes gradientFlow {
       0% { transform: translate(-9%, -8%) rotate(0deg); background-position: 0% 50%; }
@@ -44,14 +42,6 @@
       100% { transform: translate(-3%, 9%) rotate(-7deg); background-position: 30% 100%; }
     }
     main { width: min(100%, 560px); text-align: center; }
-    h1 {
-      margin: 0 0 34px;
-      font-size: clamp(38px, 8vw, 64px);
-      line-height: 1;
-      font-weight: 900;
-      letter-spacing: -2.5px;
-      text-shadow: 0 4px 24px rgba(0,0,0,.45);
-    }
     .continue {
       display: flex;
       align-items: center;
@@ -84,7 +74,6 @@
 </head>
 <body>
   <main>
-    <h1>Ready?</h1>
     <a class="continue" href="https://bopsvids.com/">Continue Now</a>
   </main>
 </body>
