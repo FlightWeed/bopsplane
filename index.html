@@ -44,18 +44,6 @@
       100% { transform: translate(-3%, 9%) rotate(-7deg); background-position: 30% 100%; }
     }
     main { width: min(100%, 560px); text-align: center; }
-    .mark {
-      display: inline-grid;
-      place-items: center;
-      width: 94px;
-      height: 94px;
-      margin-bottom: 26px;
-      border: 1px solid rgba(255,255,255,.65);
-      border-radius: 26px;
-      background: rgba(0,0,0,.55);
-      box-shadow: 0 12px 50px rgba(0,0,0,.35), inset 0 1px rgba(255,255,255,.15);
-      font-size: 48px;
-    }
     h1 {
       margin: 0 0 34px;
       font-size: clamp(38px, 8vw, 64px);
@@ -68,7 +56,6 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 13px;
       width: min(100%, 390px);
       min-height: 76px;
       margin: 0 auto;
@@ -89,7 +76,6 @@
       box-shadow: 0 20px 52px rgba(0,0,0,.5), 0 0 38px rgba(255,255,255,.3);
     }
     .continue:focus-visible { outline: 3px solid #fff; outline-offset: 6px; }
-    .continue span { font-size: 29px; }
     @media (prefers-reduced-motion: reduce) {
       body::before { animation: none; }
       .continue { transition: none; }
@@ -98,12 +84,8 @@
 </head>
 <body>
   <main>
-    <div class="mark" aria-label="18 plus">🔞</div>
     <h1>Ready?</h1>
-    <a class="continue" href="https://bopsvids.com/">
-      <span aria-hidden="true">🔞</span>
-      Continue Now
-    </a>
+    <a class="continue" href="https://bopsvids.com/">Continue Now</a>
   </main>
 </body>
 </html>
